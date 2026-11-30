@@ -1,5 +1,5 @@
 ***Bing Wallpaper***  
-**2026年11月30日 00:00:00 UTC+0800**  
-*[滑移中的斯凯岛,奎雷英,特罗特尼什半岛,斯凯岛,苏格兰(©Matt Anderson Photography/Getty Images)](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)*  
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg)  
-![](https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1080x1920.jpg)
+**2026年12月01日 00:00:00 UTC+0800**  
+*[帝企鹅的家园,帝企鹅,毛德皇后地,南极洲(©Stefan Christmann/Nature Picture Library)](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)*  
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg)  
+![](https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1080x1920.jpg)
