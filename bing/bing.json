@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261201",
+      "fullstartdate": "202612011600",
+      "enddate": "20261202",
+      "url": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+      "urlbase": "/th?id=OHR.ValettaSunrise_ZH-CN2806828520",
+      "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)",
+      "copyrightlink": "/search?q=%e7%93%a6%e8%8e%b1%e5%a1%94+%e9%a9%ac%e8%80%b3%e4%bb%96&form=hpcapt&mkt=zh-cn",
+      "title": "瓦莱塔的黎明",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_ValettaSunrise%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "c939fa5c4918debe18e81bb5ebbdf3e9",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261130",
       "fullstartdate": "202611301600",
       "enddate": "20261201",
@@ -114,23 +131,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261124_SunsetPoint%22&FORM=HPQUIZ",
       "wp": true,
       "hsh": "483a06801d54c4b982d4c43658e5b196",
-      "drk": 1,
-      "top": 1,
-      "bot": 1,
-      "hs": []
-    },
-    {
-      "startdate": "20261123",
-      "fullstartdate": "202611231600",
-      "enddate": "20261124",
-      "url": "/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
-      "urlbase": "/th?id=OHR.CairngormsSquirrel_ZH-CN0941302869",
-      "copyright": "红松鼠，凯恩戈姆斯国家公园，苏格兰高地 (© Scotland: The Big Picture/Minden Pictures)",
-      "copyrightlink": "/search?q=%e6%ac%a7%e4%ba%9a%e7%ba%a2%e6%9d%be%e9%bc%a0&form=hpcapt&mkt=zh-cn",
-      "title": "秋日的保护色",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261123_CairngormsSquirrel%22&FORM=HPQUIZ",
-      "wp": true,
-      "hsh": "3c81f16c7e68c454d57c4a850ff617e9",
       "drk": 1,
       "top": 1,
       "bot": 1,
