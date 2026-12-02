@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261202",
+      "fullstartdate": "202612021600",
+      "enddate": "20261203",
+      "url": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+      "urlbase": "/th?id=OHR.FicasBenghalensis_ZH-CN3012138144",
+      "copyright": "拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)",
+      "copyrightlink": "/search?q=%e4%bc%a6%e6%bb%95%e6%b3%a2%e5%b0%94%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
+      "title": "扎根历史",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261202_FicasBenghalensis%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "a1295e499dbda315bd06186e01760191",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261201",
       "fullstartdate": "202612011600",
       "enddate": "20261202",
@@ -114,23 +131,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261125_RFHilo%22&FORM=HPQUIZ",
       "wp": true,
       "hsh": "844cfed9401ded2b0052be722ebb07a6",
-      "drk": 1,
-      "top": 1,
-      "bot": 1,
-      "hs": []
-    },
-    {
-      "startdate": "20261124",
-      "fullstartdate": "202611241600",
-      "enddate": "20261125",
-      "url": "/th?id=OHR.SunsetPoint_ZH-CN5737034685_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
-      "urlbase": "/th?id=OHR.SunsetPoint_ZH-CN5737034685",
-      "copyright": "日落观景点，布莱斯峡谷国家公园，犹他州 (© Colin D. Young/Alamy)",
-      "copyrightlink": "/search?q=%e5%b8%83%e8%8e%b1%e6%96%af%e5%b3%a1%e8%b0%b7%e5%9b%bd%e5%ae%b6%e5%85%ac%e5%9b%ad&form=hpcapt&mkt=zh-cn",
-      "title": "美国西南部的一场雪",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261124_SunsetPoint%22&FORM=HPQUIZ",
-      "wp": true,
-      "hsh": "483a06801d54c4b982d4c43658e5b196",
       "drk": 1,
       "top": 1,
       "bot": 1,
