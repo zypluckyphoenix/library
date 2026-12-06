@@ -1,5 +1,5 @@
 ***Bing Wallpaper***  
-**2026年12月06日 00:00:00 UTC+0800**  
-*[童话般的全景,俯瞰多瑙河的渔人堡,布达佩斯,匈牙利(©ZoltanGabor/Getty Images)](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)*  
-![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg)  
-![](https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg)
+**2026年12月07日 00:00:00 UTC+0800**  
+*[冬日的静谧雪境,喀纳斯冬日雪景,新疆,中国(©HuanPhoto/Shutterstock)](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)*  
+![](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg)  
+![](https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg)
