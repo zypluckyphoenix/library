@@ -1,5 +1,5 @@
 ***Bing Wallpaper***  
-**2026年12月14日 00:00:00 UTC+0800**  
-*[观鸟爱好者,集合!,暴风雪中栖息在桤木上的白腰朱顶雀,纽约,美国(©Marie Read/Minden Pictures)](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)*  
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg)  
-![](https://www.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1080x1920.jpg)
+**2026年12月15日 00:00:00 UTC+0800**  
+*[黑森林中的璀璨灯火,圣诞集市,拉芬纳峡谷,黑森林,德国(©Arnulf Hettrich/Getty Images)](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg)*  
+![](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_UHD.jpg)  
+![](https://www.bing.com/th?id=OHR.BlackForest_ZH-CN0985743298_1080x1920.jpg)
