@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261227",
+      "fullstartdate": "202612271600",
+      "enddate": "20261228",
+      "url": "/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+      "urlbase": "/th?id=OHR.GwaliorTemple_ZH-CN4486212672",
+      "copyright": "萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)",
+      "copyrightlink": "/search?q=%e4%b8%ad%e5%a4%ae%e9%82%a6%e7%93%9c%e5%bb%96%e5%b0%94%e5%a0%a1&form=hpcapt&mkt=zh-cn",
+      "title": "砂岩上的雕刻",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261227_GwaliorTemple%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "400cd1f8fbc87b1d7af2f043e33d4b34",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261226",
       "fullstartdate": "202612261600",
       "enddate": "20261227",
@@ -114,23 +131,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261220_BNPsunrise%22&FORM=HPQUIZ",
       "wp": true,
       "hsh": "17c91d23d0025ec3fce90bd87ed71652",
-      "drk": 1,
-      "top": 1,
-      "bot": 1,
-      "hs": []
-    },
-    {
-      "startdate": "20261219",
-      "fullstartdate": "202612191600",
-      "enddate": "20261220",
-      "url": "/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
-      "urlbase": "/th?id=OHR.Hamnoy_ZH-CN5658619076",
-      "copyright": "哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)",
-      "copyrightlink": "/search?q=%e6%8c%aa%e5%a8%81%e5%93%88%e5%a7%86%e8%af%ba%e4%bc%8a&form=hpcapt&mkt=zh-cn",
-      "title": "温暖极夜",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261219_Hamnoy%22&FORM=HPQUIZ",
-      "wp": true,
-      "hsh": "dd12eb113fc1bffe604811614e7bb867",
       "drk": 1,
       "top": 1,
       "bot": 1,
