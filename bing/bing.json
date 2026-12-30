@@ -1,6 +1,23 @@
 {
   "images": [
     {
+      "startdate": "20261230",
+      "fullstartdate": "202612301600",
+      "enddate": "20261231",
+      "url": "/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
+      "urlbase": "/th?id=OHR.LondonNYE_ZH-CN5407461757",
+      "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)",
+      "copyrightlink": "/search?q=%e8%b7%a8%e5%b9%b4%e5%a4%9c&form=hpcapt&mkt=zh-cn",
+      "title": "再见，2026！",
+      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261230_LondonNYE%22&FORM=HPQUIZ",
+      "wp": true,
+      "hsh": "89f5bba973f569702db9a28d0189ec5c",
+      "drk": 1,
+      "top": 1,
+      "bot": 1,
+      "hs": []
+    },
+    {
       "startdate": "20261229",
       "fullstartdate": "202612291600",
       "enddate": "20261230",
@@ -114,23 +131,6 @@
       "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261223_SantaStockings%22&FORM=HPQUIZ",
       "wp": true,
       "hsh": "95a18bf83ee9afde66e22ca0c2faee8b",
-      "drk": 1,
-      "top": 1,
-      "bot": 1,
-      "hs": []
-    },
-    {
-      "startdate": "20261222",
-      "fullstartdate": "202612221600",
-      "enddate": "20261223",
-      "url": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4",
-      "urlbase": "/th?id=OHR.EdinburghHoliday_ZH-CN6209444620",
-      "copyright": "穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)",
-      "copyrightlink": "/search?q=%e7%a9%b9%e9%a1%b6+%e7%88%b1%e4%b8%81%e5%a0%a1+%e5%9c%a3%e8%af%9e%e8%8a%82&form=hpcapt&mkt=zh-cn",
-      "title": "披上璀璨灯饰",
-      "quiz": "/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261222_EdinburghHoliday%22&FORM=HPQUIZ",
-      "wp": true,
-      "hsh": "002d168a2611083d37a3834c29ec3641",
       "drk": 1,
       "top": 1,
       "bot": 1,
