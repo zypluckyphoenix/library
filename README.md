@@ -1,5 +1,5 @@
 ***Bing Wallpaper***  
-**2026年12月31日 00:00:00 UTC+0800**  
-*[再见,2026!,跨年夜午夜的大本钟,伦敦,英格兰(©oversnap/Getty Images)](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)*  
-![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg)  
-![](https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1080x1920.jpg)
+**2027年01月01日 00:00:00 UTC+0800**  
+*[新年小憩,在树上休息的狮子,塞伦盖蒂国家公园,坦桑尼亚(©Photoservice/Getty Images Plus)](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)*  
+![](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg)  
+![](https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1080x1920.jpg)
